@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		2793EF342E647D41007940F5 /* start.txt in Resources */ = {isa = PBXBuildFile; fileRef = 2793EF332E647D41007940F5 /* start.txt */; };
+		2793EF362E649580007940F5 /* readme.md in Resources */ = {isa = PBXBuildFile; fileRef = 2793EF352E649579007940F5 /* readme.md */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -32,6 +33,7 @@
 		273CDD8E2E64220A0012B4CC /* world scrambleTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "world scrambleTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		273CDD982E64220A0012B4CC /* world scrambleUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "world scrambleUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		2793EF332E647D41007940F5 /* start.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = start.txt; sourceTree = "<group>"; };
+		2793EF352E649579007940F5 /* readme.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = readme.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -48,6 +50,11 @@
 		273CDD9B2E64220A0012B4CC /* world scrambleUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = "world scrambleUITests";
+			sourceTree = "<group>";
+		};
+		2793EF372E64959C007940F5 /* assets */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = assets;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -80,6 +87,8 @@
 		273CDD782E6422090012B4CC = {
 			isa = PBXGroup;
 			children = (
+				2793EF372E64959C007940F5 /* assets */,
+				2793EF352E649579007940F5 /* readme.md */,
 				273CDD832E6422090012B4CC /* world scramble */,
 				273CDD912E64220A0012B4CC /* world scrambleTests */,
 				273CDD9B2E64220A0012B4CC /* world scrambleUITests */,
@@ -115,6 +124,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				273CDD832E6422090012B4CC /* world scramble */,
+				2793EF372E64959C007940F5 /* assets */,
 			);
 			name = "world scramble";
 			packageProductDependencies = (
@@ -218,6 +228,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				2793EF362E649580007940F5 /* readme.md in Resources */,
 				2793EF342E647D41007940F5 /* start.txt in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

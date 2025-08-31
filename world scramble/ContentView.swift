@@ -50,8 +50,8 @@ struct ContentView: View {
         // lowercase and trim the word, to make sure we don't add duplicate words with case differences
         let answer = newWord.lowercased().trimmingCharacters(in: .whitespacesAndNewlines)
         
-        // exit if the remaining string is empty
-        guard answer.count > 0 else {return}
+        // exit if the remaining string is empty or contains only 1 character
+        guard answer.count > 1 else {return}
         
         guard isOriginal(word: answer) else{
             wordError(title: "Word used already", message: "Be more original")
